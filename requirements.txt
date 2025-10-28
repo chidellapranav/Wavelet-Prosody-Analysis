@@ -1,0 +1,10 @@
+PyWavelets
+numpy
+matplotlib
+scipy
+praat-parselmouth
+torch 
+librosa
+pandas
+tts
+streamlit
